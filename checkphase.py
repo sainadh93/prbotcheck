@@ -8,7 +8,7 @@ DO NOT deploy this code anywhere.
 
 from flask import Flask, request
 import sqlite3
-
+print("hello")
 app = Flask(__name__)
 
 # ── Vulnerability 1: eval() on user input ─────────────────────────────────────
